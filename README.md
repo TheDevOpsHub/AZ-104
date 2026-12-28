@@ -200,7 +200,6 @@ For more practice, do the [official labs](#labs-and-practice-environments) below
 - [Official practice assessment for AZ-104](https://aka.ms/AZ104-PA): free, needs a sign-in. This is the new version that Microsoft recommends
 - [Practice Assessments for Microsoft Certifications](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications): the older version. Microsoft says it is no longer updated
 - [Tutorials Dojo: AZ-104 practice exams](https://tutorialsdojo.com/courses/az-104-microsoft-azure-administrator-practice-exams/)
-- ExamTopics - Microsoft AZ-104 Exam: https://www.examtopics.com/exams/microsoft/az-104/
 
 ### Reading and community
 
