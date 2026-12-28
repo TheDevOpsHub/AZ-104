@@ -92,7 +92,7 @@ Sources: [scaling](https://learn.microsoft.com/en-us/azure/app-service/manage-au
 - To move a VM to another **region**, use Azure Resource Mover or Site Recovery. A normal resource move does not change the region.
 - Ultra Disk and Premium SSD v2 cannot be OS disks.
 - A free managed certificate does not support wildcard names.
-- New subscriptions cannot deploy old VM sizes such as B1s. Pick a current size.
+- New subscriptions have restrictions for old VM sizes such as B1s. Pick a current size.
 
 ## Commands
 
