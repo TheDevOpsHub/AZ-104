@@ -2,7 +2,7 @@
 
 Six small labs. Each one covers skills from the exam outline and takes about one hour.
 
-> **Please read:** the commands and Bicep files were checked for syntax and names only. They were **not deployed** to a real subscription. Read each command before you run it. If something does not work, please open an issue.
+> **Please read:** command names and options were checked against the Azure CLI help, and Bicep names against the template reference. Nothing was **deployed** to a real subscription. Read each command before you run it. If something does not work, please open an issue.
 
 | Lab | Exam domain | Main cost |
 | --- | --- | --- |

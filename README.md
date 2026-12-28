@@ -140,7 +140,7 @@ Then test yourself with the [practice questions](practice-questions.md). They ar
 
 Six small labs for a free or low-cost subscription. Each lab has a goal, a cost note and cleanup steps. Read the [lab guide](labs/README.md) first.
 
-> The commands in these labs were checked for syntax only. They were **not deployed** to a real subscription. Always review a command before you run it.
+> The commands were checked against the Azure CLI help, and the Bicep names against the template reference. The labs were **not deployed** to a real subscription. Always review a command before you run it.
 
 For more practice, do the [official labs](#labs-and-practice-environments) below.
 
