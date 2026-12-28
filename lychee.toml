@@ -1,0 +1,17 @@
+# Settings for the link checker (https://lychee.cli.rs)
+
+# Also check links to headings inside this repository.
+include_fragments = "anchor-only"
+
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 8
+
+# Some sites limit automated requests. A limit does not mean that the link is dead.
+accept = ["200..=299", "429"]
+
+exclude = [
+  # Refuses automated requests (403).
+  '^https://www\.reddit\.com/',
+]
